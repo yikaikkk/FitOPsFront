@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">FitOps</string>
+    <string name="title_training">训练记录</string>
+    <string name="title_history">历史记录</string>
+    <string name="title_analysis">数据分析</string>
+    <string name="add_workout">添加训练</string>
+    <string name="add_exercise">添加动作</string>
+    <string name="add_set">添加组数</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="workout_name">训练名称</string>
+    <string name="exercise_name">动作名称</string>
+    <string name="weight">重量</string>
+    <string name="reps">次数</string>
+    <string name="notes">备注</string>
+    <string name="no_workouts">暂无训练记录</string>
+    <string name="no_exercises">暂无动作记录</string>
+    <string name="no_sets">暂无组数记录</string>
+</resources>
